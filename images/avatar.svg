@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Developer Profile Illustration</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#476c8a"/>
+      <stop offset="100%" stop-color="#2c4a63"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Circle Background -->
+  <circle cx="160" cy="160" r="154" fill="url(#bgGrad)" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="160" cy="160" r="134" fill="#cfe2ff" opacity="0.55"/>
+
+  <!-- Clip to Circle -->
+  <clipPath id="circleClip">
+    <circle cx="160" cy="160" r="148"/>
+  </clipPath>
+
+  <g clip-path="url(#circleClip)">
+    <!-- Shoulders / Suit -->
+    <path d="M52 315 C56 245 96 222 160 222 C224 222 264 245 268 315 Z" fill="url(#suitGrad)"/>
+    <!-- Jacket Lapels -->
+    <path d="M118 225 L160 296 L202 225 L186 218 L160 264 L134 218 Z" fill="#1e3a52"/>
+    <!-- White Shirt -->
+    <polygon points="134,218 186,218 160,290" fill="#ffffff"/>
+    <!-- Red/Coral Tie -->
+    <polygon points="154,230 166,230 169,282 160,295 151,282" fill="#ff735c"/>
+    <polygon points="151,222 169,222 165,233 155,233" fill="#e55a44"/>
+
+    <!-- Neck -->
+    <rect x="142" y="180" width="36" height="44" rx="14" fill="#f3c5ad"/>
+    <path d="M142 192 Q160 206 178 192 L178 182 L142 182 Z" fill="#e4ad92"/>
+
+    <!-- Ears -->
+    <circle cx="106" cy="144" r="14" fill="#f3c5ad"/>
+    <circle cx="214" cy="144" r="14" fill="#f3c5ad"/>
+
+    <!-- Face -->
+    <rect x="108" y="84" width="104" height="114" rx="48" fill="#fbd7c2"/>
+    <!-- Subtle Cheek Shadow -->
+    <path d="M160 84 C190 84 212 106 212 138 L212 150 C212 180 189 198 160 198 Z" fill="#f6c7ae" opacity="0.35"/>
+
+    <!-- Hair -->
+    <path d="M104 134 C102 88 126 62 162 62 C196 62 218 82 216 130 C210 110 200 102 186 102 C164 102 146 112 122 110 C112 110 107 120 104 134 Z" fill="#233b53"/>
+    <path d="M126 68 C144 56 178 56 196 72 C176 70 150 74 126 68 Z" fill="#324f6d"/>
+  </g>
+</svg>

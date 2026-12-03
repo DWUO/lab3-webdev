@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anmol Trivedi | Portfolio (Lab 3)</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <!-- Header & Primary Navigation (Flexbox) -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">Anmol<span>.Portfolio</span></a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact" class="nav-contact-btn">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section: Animated Title on Left, Profile Image on Right -->
+    <section id="home" class="hero-section">
+      <div class="container home-flex">
+        <div class="home-text fade-in-up">
+          <span class="student-badge">1st Year Undergrad Student &bull; B.Tech CSE Core</span>
+          <h1>Hello, I'm <span>Anmol Trivedi</span></h1>
+          <h2 class="animated-role">Software Engineer &amp; CS Student</h2>
+          <p>
+            Welcome to my portfolio website! I am a first-year Computer Science student at K.R. Mangalam
+            University, building modern responsive web applications, strengthening programming logic, and
+            exploring the MERN stack.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#about" class="btn btn-secondary">About Me</a>
+          </div>
+        </div>
+
+        <div class="home-photo fade-in-up">
+          <div class="pfp-frame">
+            <img src="pfp/profile.jpg" alt="Anmol Trivedi — Computer Science Student">
+            <div class="pfp-label">Anmol Trivedi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (CSS Grid) -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-intro">Here is a brief overview of who I am and my learning path.</p>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>My Journey</h3>
+            <p>
+              I love turning ideas into code and curiosity into creations. Always experimenting, constantly learning,
+              and building things one line at a time. Not just here to use technology, but to understand it and create
+              with it.
+            </p>
+            <p>
+              During my first year, I have been building a strong foundation in C, Python, HTML5, CSS3,
+              Flexbox, CSS Grid, and JavaScript basics. I believe consistent practice and building real
+              mini-projects are the best ways to grow as a developer.
+            </p>
+
+            <h4 class="hobbies-title">My Hobbies &amp; Interests</h4>
+            <ul class="hobby-list">
+              <li>Exploring new technologies and experimenting with code</li>
+              <li>Building side projects and solving programming challenges</li>
+              <li>Exploring UI/UX design and creative web experiences</li>
+              <li>Gaming, tech exploration, and open-source projects</li>
+            </ul>
+          </div>
+
+          <aside class="academic-card">
+            <h3>Academic Info</h3>
+
+            <div class="academic-row">
+              <strong>Current Year:</strong> 1st Year (Batch 2026–2030)
+            </div>
+            <div class="academic-row">
+              <strong>Course:</strong> B.Tech Computer Science
+            </div>
+            <div class="academic-row">
+              <strong>University:</strong> K.R. Mangalam University
+            </div>
+            <div class="academic-row">
+              <strong>Interests:</strong> Programming &amp; Problem Solving
+            </div>
+            <div class="academic-row">
+              <strong>Learning:</strong> C, Python, HTML, CSS, JS &amp; MERN
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (CSS Grid) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-intro">Technical skills I have learned and am actively practicing in college.</p>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>HTML5</h3>
+              <span class="skill-badge">Proficient</span>
+            </div>
+            <p>Structuring clean, semantic, and accessible web pages with proper tags and forms.</p>
+            <div class="progress">
+              <div style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>CSS3 &amp; Styling</h3>
+              <span class="skill-badge">Intermediate</span>
+            </div>
+            <p>Styling modern interfaces with variables, animations, transitions, and responsive designs.</p>
+            <div class="progress">
+              <div style="width: 78%;"></div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>Flexbox &amp; CSS Grid</h3>
+              <span class="skill-badge">Intermediate</span>
+            </div>
+            <p>Arranging navigation bars, hero banners, and multi-column card layouts fluidly.</p>
+            <div class="progress">
+              <div style="width: 75%;"></div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>JavaScript</h3>
+              <span class="skill-badge">Learning</span>
+            </div>
+            <p>Building interactive console programs, loops, conditionals, and DOM logic.</p>
+            <div class="progress">
+              <div style="width: 60%;"></div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>Python</h3>
+              <span class="skill-badge">Proficient</span>
+            </div>
+            <p>Writing modular scripts, solving logic problems, and automating small tasks.</p>
+            <div class="progress">
+              <div style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <h3>C Programming</h3>
+              <span class="skill-badge">College Core</span>
+            </div>
+            <p>Understanding memory, loops, arrays, functions, and core algorithmic logic.</p>
+            <div class="progress">
+              <div style="width: 65%;"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (CSS Grid) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-intro">Practical projects I have built to apply my web development and coding skills.</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div>
+              <h3>Personal Portfolio</h3>
+              <p>
+                A responsive portfolio upgraded using semantic HTML5, CSS Grid, Flexbox,
+                keyframe animations, and relative units across desktop, tablet, and mobile screens.
+              </p>
+              <div class="tag-container">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Flexbox &amp; Grid</span>
+              </div>
+            </div>
+            <a href="#home" class="project-link">View Project &rarr;</a>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <h3>Sahayak</h3>
+              <p>
+                A campus emergency response coordination platform designed to help students report
+                emergencies and connect with appropriate responders quickly. Currently under development.
+              </p>
+              <div class="tag-container">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Supabase</span>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/DWUO/sahayak" class="project-link" target="_blank">
+                View Project →
+              </a>
+              <a href="https://sahayak-neon-six.vercel.app/" class="project-link" target="_blank">
+                Live Site →
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <h3>YouTube UI Clone</h3>
+              <p>
+                A responsive front-end interface inspired by YouTube, built to practice navigation bars,
+                sidebar layouts, video thumbnail grids, and Flexbox alignment.
+              </p>
+              <div class="tag-container">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Flexbox</span>
+              </div>
+            </div>
+            <a href="https://github.com/DWUO/Web-dev/tree/main/html%20css/YouTube-clone" class="project-link">View
+              Project &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section (CSS Grid) -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title">Milestones & Experience.</h2>
+        <p class="section-intro">Key milestones in my academic and coding journey so far.</p>
+
+        <div class="achievement-list">
+          <article class="achievement">
+            <div class="achievement-num">01</div>
+            <div>
+              <h3>First Portfolio — From Scratch</h3>
+              <p>Designed and developed a personal portfolio using HTML5, CSS3, Flexbox, and CSS Grid.</p>
+            </div>
+          </article>
+
+          <article class="achievement">
+            <div class="achievement-num">02</div>
+            <div>
+              <h3>Hackathon Experience — Aarambhathon 2.0</h3>
+              <p>Collaborated with a team to develop Sahayak, a campus emergency response coordination platform.</p>
+            </div>
+          </article>
+
+          <article class="achievement">
+            <div class="achievement-num">03</div>
+            <div>
+              <h3>Exploring Full-Stack Development</h3>
+              <p>Worked with React, JavaScript, Supabase, and SQL while exploring frontend and backend integration..</p>
+            </div>
+          </article>
+
+          <article class="achievement">
+            <div class="achievement-num">04</div>
+            <div>
+              <h3>Programming & Problem Solving</h3>
+              <p>Building strong foundations in Python and C through hands-on coding and algorithmic problem-solving.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (CSS Grid) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-intro">Feel free to get in touch with me for college projects or queries.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>
+              I am always happy to connect with batchmates, seniors, and anyone interested in tech.
+              You can reach out directly via email or the contact form.
+            </p>
+
+            <div class="contact-box">
+              <span>Email</span>
+              <strong>anmol.trivedi.ai@gmail.com</strong>
+            </div>
+
+            <div class="contact-box">
+              <span>Education</span>
+              <strong>1st Year B.Tech CSE &bull; K.R. Mangalam University</strong>
+            </div>
+
+            <div class="contact-box">
+              <span>Status</span>
+              <strong>Open to learning &amp; team projects</strong>
+            </div>
+
+
+            <div class="contact-box">
+              <span>GitHub</span>
+              <a style="font-size: 14px; color: black; font-weight: 500;"
+                href="https://github.com/Dwuo"> https://github.com/DWUO</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" action="#" method="post">
+            <h3>Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Anmol Trivedi's Portfolio &middot; 1st Year Undergrad</p>
+      <p>&copy; 2026 Anmol Trivedi &middot; Keep learning and coding.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to Top">&uarr; Back to Top</a>
+
+</body>
+
+</html>
